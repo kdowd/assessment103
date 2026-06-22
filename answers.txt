@@ -1,0 +1,57 @@
+Task 1: Agile Project Management Methodology (6%)
+As it relates to your build. 103.1 was geberal questions about Agile. This section is where you give specific information
+about  any Agile processes you may have used.
+
+Several Agile methodologies can be used for software development projects, each with its own principles, practices, and suitability for
+different project durations and contexts.
+Discuss any three Agile methodologies and select a methodology suitable for the project you have chosen. Provide two reasons for
+your selection.
+Task 2: Stages of Software Development (7%)
+For the project you have selected, identify and explain various stages of the project when you are using Agile software development
+methodology. You need to identify and explain at least five stages.
+Task 3: Roles and responsibilities (7%)
+For the project you have selected, identify the roles and explain the responsibilities of team members in the project when you are
+using Agile software development methodology.
+You need to identify at least five roles and explain the responsibilities.
+Task 4: Code Review (40%)
+After selecting a software development project scenario, provide a comprehensive code review. Detail the Agile methodology applied,
+including the stages of the methodology you followed, and the team members involved in the project.
+In your review, outline the stages of the project, their goals, timeframes, tasks performed, and the responsibilities of each team
+member. Additionally, include a thorough evaluation of the code, focusing on its structure, quality, adherence to best practices, and
+any improvements or changes recommended by the team during the review process.
+Task 5: Project Proposal (20%)
+Following the selection of a software development project scenario, the roles you have identified, and the plan you have devised in
+previous tasks, now exploring your creative and critical thinking skills, develop a project proposal.
+Your project proposal should include the following:
+
+1. Introduction
+Our proposed software solution to scenario ????
+2. Project Overview/ Background
+The organisation needs a unified, secure and efficient way to track and update crucial data relating to our users
+3. Project Objective
+Develop an console application that will
+All
+4. Project Scope
+5. Methodology
+6. Project Team
+7. Project Stages
+8. Project Deliverables
+9. Project Budget
+10. Project Timelines
+11. Project Risks and Management
+12. Quality Assurance
+13. Communication Plan
+14. Approval
+15. Sign-off
+Your proposal must be between 800-1000 words
+
+PART B
+LO3: Demonstrate social sensitivity through working effectively in development teams.
+This part of the assessment is individual work, and you are required to complete it on your own.
+This part of the assessment needs to be completed after your group has submitted Part A of the assessment.
+In this part of the assessment, you are required to provide evidence for the social sensitivity you have demonstrated while working in a
+team for PART A of this assessment.
+Task 1: Social Sensitivity (8%)
+While working on Part A of this assessment as a group and writing a project proposal, you must have operated with professionalism,
+self-awareness and demonstrated social sensitivity within your culturally and gender-diverse team.
+Provide at least three examples where you demonstrated social sensitivity within your team.
